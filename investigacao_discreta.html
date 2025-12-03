@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Investigação Discreta de Traição — Avaliação Inicial Grátis</title>
+  <meta name="description" content="Se você desconfia que ele(a) está indo a motéis ou lugares indevidos, nós encontramos a verdade — com discrição e provas legais. Avaliação inicial e teste grátis." />
+  <link rel="icon" href="incone.jpg" type="image/jpeg" />
+  <link rel="apple-touch-icon" href="incone.jpg" />
+  <meta name="theme-color" content="#25d366" />
+  <style>
+    :root{
+      --bg:#f8fafc; --card:#ffffff; --muted:#64748b; --accent:#25d366; --accent-2:#128C7E; --wa:#25d366;
+      --text:#0f172a; --border:#e5e7eb; --shadow:0 8px 24px rgba(0,0,0,0.06);
+      --glass: rgba(255,255,255,0.65); --success:#22c55e; --danger:#ef4444;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; background:#ffffff;
+      color:var(--text); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    .container{max-width:1060px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo-img{width:56px;height:56px;border-radius:12px;object-fit:cover;border:1px solid var(--border);box-shadow:var(--shadow)}
+    h1{margin:0;font-size:24px;color:#fff}
+    h1{margin:0;font-size:26px;color:#0f172a}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    nav{display:flex;gap:10px}
+    nav a{color:#0f172a;text-decoration:none;padding:10px 14px;border-radius:10px;font-size:14px;border:1px solid var(--border)}
+    nav a.cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#051217;font-weight:700;border:none}
+    main{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:12px}
+    .hero{
+      background:#ffffff;border-radius:14px;padding:28px;border:1px solid var(--border);box-shadow:var(--shadow)
+    }
+    .hero h2{font-size:30px;margin:0 0 10px;color:#0f172a}
+    .hero p.sub{color:#0f172a;margin:0 0 18px}
+    .features{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+    .feature{background:#ffffff;padding:14px;border-radius:12px;flex:1 1 200px;border:1px solid var(--border);box-shadow:var(--shadow)}
+    .feature h4{margin:0 0 6px;font-size:15px}
+    .feature p{margin:0;color:#0f172a;font-size:14px}
+    .list{margin:16px 0;padding-left:18px;color:#0f172a}
+    .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+    .step{background:#ffffff;padding:12px;border-radius:12px;border:1px solid var(--border);box-shadow:var(--shadow)}
+    .step h5{margin:0 0 6px}
+    .testimonials{margin-top:18px;display:grid;gap:12px}
+    .testimony{background:#ffffff;padding:14px;border-radius:12px;border:1px solid var(--border);color:#0f172a;box-shadow:var(--shadow);display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:start}
+    .testimony img.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:1px solid var(--border)}
+    aside.card{
+      background:#ffffff;
+      border-radius:14px;padding:22px;border:1px solid var(--border);box-shadow:var(--shadow);
+      height:fit-content;
+    }
+    .card h3{margin:0 0 6px}
+    .form-row{display:flex;gap:10px}
+    label{display:block;font-size:13px;margin-bottom:6px;color:var(--muted)}
+    input[type="text"],input[type="email"],textarea{
+      width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.05);background:transparent;color:#eaf6ff;
+      font-size:14px
+    }
+    textarea{min-height:110px;resize:vertical}
+    .btn{display:inline-block;padding:12px 16px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#051217;font-weight:700;border:none;cursor:pointer;text-decoration:none;font-size:15px}
+    .btn.whatsapp{background:linear-gradient(90deg,var(--wa),#1ebe57);color:#051217}
+    .whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:999;width:56px;height:56px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,0.35)}
+    .whatsapp-float svg{width:28px;height:28px;fill:#051217}
+    .muted-small{font-size:13px;color:var(--muted);margin-top:10px}
+    footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+    .legal{background:#ffffff;padding:12px;border-radius:12px;margin-top:18px;color:var(--muted);font-size:13px;border:1px solid var(--border);box-shadow:var(--shadow)}
+    @media (max-width:980px){
+      main{grid-template-columns:1fr; padding-bottom:20px}
+      .steps{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img class="logo-img" src="incone.jpg" alt="AchaFone" width="56" height="56" decoding="async" />
+        <div>
+          <h1>AchaFone — Investigação Discreta</h1>
+          <p class="lead">Atendimento confiável, sigiloso e profissional.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a class="cta" href="https://wa.me/5511930158274?text=Ol%C3%A1%2C%20quero%20falar%20com%20Investigacao%20Discreta" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <h2 id="hero-title">Investigação discreta com provas legais e atendimento humano</h2>
+        <p class="sub">Avaliação inicial gratuita. Fale agora pelo WhatsApp e receba orientação segura.</p>
+
+        <p>
+          A dúvida corrói. Você passa noites vasculhando o celular, inventando explicações, vivendo na expectativa do próximo sinal.
+          Isso não é só curiosidade: é necessidade de proteger sua saúde emocional, seus filhos e suas decisões.
+          Nossa equipe atua em casos de infidelidade envolvendo deslocamentos a motéis e locais impróprios para o vínculo familiar ou profissional — sempre usando métodos legais, discretos e com foco em resultados que você possa usar para decidir o próximo passo.
+        </p>
+
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn whatsapp" href="https://wa.me/5511930158274?text=Ol%C3%A1%2C%20quero%20informacoes%20sobre%20investiga%C3%A7%C3%A3o%20discreta" target="_blank" rel="noopener" aria-label="Abrir conversa no WhatsApp">Falar agora no WhatsApp</a>
+          <a class="btn" href="#contato">Ver formulário</a>
+        </div>
+
+        <div class="features" aria-hidden="false">
+          <div class="feature">
+            <h4>Provas documentadas</h4>
+            <p>Fotos, vídeos e registros de horários com integridade para uso jurídico.</p>
+          </div>
+          <div class="feature">
+            <h4>Monitoramento discreto</h4>
+            <p>Relatórios claros e assináveis prontos para orientação legal.</p>
+          </div>
+          <div class="feature">
+            <h4>Atendimento humano</h4>
+            <p>Orientação emocional e suporte durante todo o processo.</p>
+          </div>
+          <div class="feature">
+            <h4>Sigilo total</h4>
+            <p>Sua identidade e seu caso ficam protegidos em todas as etapas.</p>
+          </div>
+        </div>
+
+        <div id="como-funciona" class="legal" style="margin-top:18px">
+          <strong>Como funciona</strong>
+          <ul class="list">
+            <li>Conversa inicial sigilosa e gratuita para entender o caso.</li>
+            <li>Plano objetivo, prazos e custos transparentes antes de iniciar.</li>
+            <li>Trabalho de campo profissional com documentação técnica e legal.</li>
+          </ul>
+        </div>
+
+        <h3 style="margin-top:14px">O que entregamos</h3>
+        <ul class="list">
+          <li>Localização e documentação de encontros em motéis e locais suspeitos (fotos, vídeos, registros de horários), com respeito absoluto à legislação.</li>
+          <li>Monitoramento discreto e relatórios claros prontos para uso jurídico.</li>
+          <li>Atendimento humano: orientação emocional e suporte durante todo o processo.</li>
+          <li>Sigilo total: sua identidade e seu caso ficam protegidos.</li>
+        </ul>
+
+        <h3 style="margin-top:8px">Passos simples</h3>
+        <div class="steps" aria-hidden="false">
+          <div class="step"><h5>1. Conversa confidencial</h5><p class="muted-small">Entendemos os indícios com sigilo total.</p></div>
+          <div class="step"><h5>2. Plano objetivo</h5><p class="muted-small">Metas, prazos e custos definidos com transparência.</p></div>
+          <div class="step"><h5>3. Campo profissional</h5><p class="muted-small">Coleta de provas com documentação técnica e legal.</p></div>
+          <div class="step"><h5>4. Relatório final</h5><p class="muted-small">Entrega organizada para decisões seguras.</p></div>
+        </div>
+
+        <div id="depoimentos" style="margin-top:16px">
+          <h3>Depoimentos reais</h3>
+          <div class="testimonials">
+            <div class="testimony">
+              <img class="avatar" src="hh100.jpg" alt="Cliente" loading="lazy" decoding="async" width="56" height="56" />
+              <div>
+                <strong>Mariana, 34 — São Paulo</strong>
+                <p>Eu desconfiava dos “plantões”. Em três noites seguidas, o relatório mostrou o mesmo carro entrando em motel na Marginal por volta das 23h. As imagens, horários e a placa foram suficientes para eu decidir com calma. Doeu, mas foi o fim da dúvida.</p>
+              </div>
+            </div>
+
+            <div class="testimony">
+              <img class="avatar" src="mm333.jpg" alt="Cliente" loading="lazy" decoding="async" width="56" height="56" />
+              <div>
+                <strong>Rodrigo, 41 — Rio de Janeiro</strong>
+                <p>As “aulas de yoga” terminavam sempre na mesma casa, a poucas quadras do trabalho dela. O acompanhamento discreto comprovou encontros duas vezes por semana, com registros de chegada e saída. Com os fatos, eu finalmente recuperei meu sono.</p>
+              </div>
+            </div>
+
+            <div class="testimony">
+              <img class="avatar" src="hh555.jpg" alt="Cliente" loading="lazy" decoding="async" width="56" height="56" />
+              <div>
+                <strong>Joana, 28 — Belo Horizonte</strong>
+                <p>Ele dizia “jantar com clientes”. O material mostrou idas a um motel na Cristiano Machado e, depois, direto para a casa da mesma pessoa. Recebi fotos e horários sem exposição desnecessária. Tive clareza para tomar minha decisão sem brigas.</p>
+              </div>
+            </div>
+
+            <div class="testimony">
+              <img class="avatar" src="mm555.jpg" alt="Cliente" loading="lazy" decoding="async" width="56" height="56" />
+              <div>
+                <strong>Fábio, 46 — São Paulo</strong>
+                <p>Meu foco eram os filhos. Precisava saber a verdade sem espetáculo. O relatório técnico mostrou encontros fixos em um motel de bairro e em um apartamento alugado. Tudo discreto e dentro da lei. Me deu base para proteger a família.</p>
+              </div>
+            </div>
+
+            <div class="testimony">
+              <img class="avatar" src="hh666.jpg" alt="Cliente" loading="lazy" decoding="async" width="56" height="56" />
+              <div>
+                <strong>Aline, 38 — Curitiba</strong>
+                <p>Eu não queria humilhar ninguém, só saber. O acompanhamento mostrou o padrão: mensagens, saída rápida e chegada no mesmo motel às sextas. Com provas objetivas, consegui encerrar um ciclo e seguir com respeito a mim mesma.</p>
+              </div>
+            </div>
+
+            <div class="testimony">
+              <img class="avatar" src="mm999.jpg" alt="Cliente" loading="lazy" decoding="async" width="56" height="56" />
+              <div>
+                <strong>Marcos, 37 — Salvador</strong>
+                <p>Eu evitava conflitos. As imagens mostraram a entrada da esposa em uma casa sempre aos sábados, com registros de horário e veículo. Sem invasões, sem risco. Só fatos. Usei o relatório para conversar com maturidade e colocar limites.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card" id="contato" aria-labelledby="contato-title">
+        <h3 id="contato-title">Fale agora no WhatsApp</h3>
+        <p class="muted-small">Atendimento sigiloso e humano. Em minutos entendemos seu caso e indicamos o melhor caminho.</p>
+        <div style="margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+          <a class="btn whatsapp" href="https://wa.me/5511930158274?text=Ol%C3%A1%2C%20preciso%20conversar%20sobre%20investiga%C3%A7%C3%A3o" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <a href="tel:+5511930158274" style="color:var(--muted);text-decoration:none;font-size:14px">Preferir ligação? +55 (11) 93015-8274</a>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>© <span id="ano"></span> Investigação Discreta — Todos os direitos reservados</div>
+      <div style="text-align:right">Trabalhamos estritamente dentro da lei • Métodos legais e documentados • Sigilo absoluto</div>
+    </footer>
+
+    <div class="legal" style="margin-top:14px">
+      <strong>Observações importantes</strong>
+      <p class="muted-small">
+        Trabalhamos estritamente dentro da lei. Utilizamos apenas métodos legais e éticos; nossas provas têm integridade para uso jurídico quando necessário.
+        Não realizamos interceptações ilegais, invasão de dispositivos, gravações clandestinas ou qualquer procedimento vedado pela legislação. Antes de publicar depoimentos, confirme autorização por escrito dos autores.
+      </p>
+    </div>
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/5511930158274?text=Ol%C3%A1%2C%20preciso%20de%20ajuda" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c7.18 0 13 5.82 13 13 0 7.17-5.82 13-13 13-2.2 0-4.27-.56-6.07-1.55L5 29l1.63-4.86A12.93 12.93 0 0 1 3 16c0-7.18 5.82-13 13-13zm0 2C9.37 5 4 10.37 4 17c0 2.25.67 4.35 1.82 6.11l-.99 2.95 3.06-1.01A11 11 0 1 0 27 17c0-6.63-5.37-12-12-12zm5.65 14.3c-.08-.13-.29-.21-.6-.37-.31-.16-1.8-.9-2.08-1-.28-.1-.48-.16-.68.16-.2.32-.78 1-.95 1.2-.17.2-.35.23-.66.08-.31-.15-1.31-.48-2.5-1.53-.92-.8-1.54-1.79-1.72-2.1-.18-.31-.02-.48.13-.64.13-.13.31-.35.46-.53.16-.18.21-.31.32-.52.11-.21.06-.39-.03-.55-.09-.16-.68-1.64-.93-2.24-.24-.57-.48-.49-.66-.49h-.56c-.19 0-.5.07-.77.39-.27.32-1.03 1.01-1.03 2.47 0 1.46 1.06 2.87 1.2 3.07.14.2 2.09 3.2 5.06 4.34 2.97 1.14 2.85.77 3.37.73.52-.04 1.73-.71 1.98-1.39.25-.68.25-1.26.17-1.39z"/></svg>
+  </a>
+
+  <script>
+    // Atualiza o ano automaticamente
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
